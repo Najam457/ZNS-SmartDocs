@@ -1,0 +1,58 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #1f2937;
+}
+
+.app {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.welcome-card {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 50px 30px;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+}
+
+.welcome-card h1 {
+    font-size: 36px;
+    margin-bottom: 14px;
+    color: #166534;
+}
+
+.welcome-card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+.status {
+    margin-top: 30px;
+    padding: 14px;
+    background: #f0fdf4;
+    border-radius: 8px;
+    color: #166534;
+}
+
+.status-dot {
+    display: inline-block;
+    height: 9px;
+    width: 9px;
+    background: #16a34a;
+    border-radius: 50%;
+    margin-right: 8px;
+}
